@@ -1,3 +1,6 @@
+<img width="1228" height="1281" alt="Myx in Phlegm" src="https://github.com/user-attachments/assets/6cd5382d-9c03-4687-884a-d0d2886fcd0f" />
+
+
 # Mix-in-Phlegm
 
 A fun and engaging stealth game where players must carefully time their coughs to blend seamlessly with surrounding background noise, avoiding the attention of everyone in the room.
