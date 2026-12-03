@@ -46,7 +46,8 @@ I am working on:
 - Planning the gameplay mechanics and sound interactions.
 - Developing the initial environments and NPC behaviors.
 
-## Planned game overall theme is purely hand-drawn background, characters, and other assets. The style of the artwork is comics art style with mess sketching style.
+The overall theme of the planned game will feature entirely hand-drawn backgrounds, characters, and other visual assets.
+The artwork will follow a comic-book art style with a rough, messy sketch aesthetic, giving the game a distinctive, expressive, and slightly raw visual identity.
 
 ## Contributors & Collaboration
 
