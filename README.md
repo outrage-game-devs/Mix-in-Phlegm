@@ -34,7 +34,7 @@ The goal is to mask the cough by synchronizing it with the environmental sounds.
 ### 4. Avoid Getting Caught
 If the player fails to properly time their cough, NPCs may notice the sound and turn their attention toward the main character.
 
-Getting noticed means the player loses the round.
+Getting noticed means the player loses the round. (
 
 ## Current Development Status
 
@@ -45,6 +45,8 @@ I am working on:
 - Establishing the overall visual theme and game atmosphere.
 - Planning the gameplay mechanics and sound interactions.
 - Developing the initial environments and NPC behaviors.
+
+## Planned game overall theme is purely hand-drawn background, characters, and other assets. The style of the artwork is comics art style with mess sketching style.
 
 ## Contributors & Collaboration
 
