@@ -1,5 +1,5 @@
 
-# Mix-in-Phlegm
+# Mix-in-Phlegm Game
 
 A fun and engaging stealth game where players must carefully time their coughs to blend seamlessly with surrounding background noise, avoiding the attention of everyone in the room.
 
